@@ -18,7 +18,8 @@ export interface Product {
   productName: string;
   price: number;
   description: string;
-  productImgUrl: string | null;
+  productImgUrl: string | null; //signed link 
+  productImgKey: string | null;
   category: number;
   quantity: number;
 }
@@ -27,9 +28,14 @@ export interface ProductRequest {
   productName: string;
   price: number;
   description: string;
-  productImgUrl: string | null;
+  productImgKey: string | null;
   category: number;
   quantity: number;
+}
+
+export interface UploadUrlResponse {
+  objectKey: string;
+  uploadUrl: string;
 }
 
 // pagination
